@@ -1,0 +1,20 @@
+// 1..5 toplamı, döngü  ve koşullu çıktı örnekleri
+tanım toplam = 0;
+tanım i = 1;
+
+( i <= 5 ) doğruyken {
+  toplam = toplam + i;
+  i = i + 1;
+}
+yaz toplam;    // 15
+
+dön ( tanım j = 1, j < 6, j = j + 2 ) {
+  toplam = toplam + j;
+}
+yaz toplam;    // 24
+
+eğer (toplam == 24 && !(toplam < 10)) ise {
+  yaz doğru;
+} değilse {
+  yaz yanlış;
+}
